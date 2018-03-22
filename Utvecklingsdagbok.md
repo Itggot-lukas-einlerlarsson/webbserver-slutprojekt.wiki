@@ -10,3 +10,11 @@ jag ska researcha login system och försöka implementera ett bra system i mitt 
 Vad för problem förväntar du dig stöta på?
 all ze problems there is.
 
+Datum 2018-03-22
+Vad har du ändrat/lagt till?
+jag fixade vagrant samt slim
+Vad stötte du på för problem?
+jag stötte på problem med css, fick inte det att funka
+Vad ska du göra nästa gång?
+fixa css och lig
+Vad för problem förväntar du dig stöta på?
