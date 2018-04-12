@@ -18,3 +18,13 @@ jag stötte på problem med css, fick inte det att funka
 Vad ska du göra nästa gång?
 fixa css och lig
 Vad för problem förväntar du dig stöta på?
+
+Datum 2018-04-12
+Vad har du ändrat/lagt till?
+Jag har fixat register och för sökt fixa login, ccs är fixat också
+Vad stötte du på för problem?
+jag fick problem med autentiseringsmetoden
+Vad ska du göra nästa gång?
+jag ska fixa login funktionen
+Vad för problem förväntar du dig stöta på?
+jag förväntar mig få problem med kontrollering av login-credentials samt login sessionen
