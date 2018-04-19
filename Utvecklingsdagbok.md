@@ -28,3 +28,13 @@ Vad ska du göra nästa gång?
 jag ska fixa login funktionen
 Vad för problem förväntar du dig stöta på?
 jag förväntar mig få problem med kontrollering av login-credentials samt login sessionen
+
+Datum 2018-04-19
+Vad har du ändrat/lagt till?
+Jag har fixat login och försöker nu fixa chatte
+Vad stötte du på för problem?
+jag fick problem med att databasen la in credentials in en array
+Vad ska du göra nästa gång?
+jag ska försöka fixa chatten med någon uppdaterings loop
+Vad för problem förväntar du dig stöta på?
+jag förväntar mig problem med loopen och databasen
