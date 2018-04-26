@@ -38,3 +38,13 @@ Vad ska du göra nästa gång?
 jag ska försöka fixa chatten med någon uppdaterings loop
 Vad för problem förväntar du dig stöta på?
 jag förväntar mig problem med loopen och databasen
+
+Datum 2018-04-26
+Vad har du ändrat/lagt till?
+Jag har försökt fixa chatten genom att loopa en updatering av databasens content och jag har även fösökt fixa layouten av chatten när man väl är inloggad.
+Vad stötte du på för problem?
+jag fick problem med att chatten inte uppdaterar CSS och att den sparar gammal cache. 
+Vad ska du göra nästa gång?
+jag ska fortsätta försöka fixa chatten med någon uppdaterings loop och fixa layout
+Vad för problem förväntar du dig stöta på?
+jag förväntar mig problem med loopen och databasen och css
